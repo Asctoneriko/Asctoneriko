@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/avatar-detail.png" width="600" alt="用键盘字符拼成的动漫头像，戴着绣花帽，刘海下露出眼睛和尖耳。">
+  <img src="./assets/toneriko-vhs.gif" width="600" alt="终端敲出命令后逐行画出 Toneriko 的字符头像">
+</p>
+
+<p align="center">
+  <img src="https://count.getloli.com/@asctoneriko-github-profile?theme=miku&amp;padding=6" width="270" alt="初音未来 Miku 主题的主页访问计数">
 </p>
 
 <details>
