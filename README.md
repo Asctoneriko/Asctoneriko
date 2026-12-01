@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/avatar-detail.svg" width="600" alt="用键盘字符拼成的动漫头像，戴着绣花帽，刘海下露出眼睛和尖耳。">
+  <img src="./assets/avatar-detail.png" width="600" alt="用键盘字符拼成的动漫头像，戴着绣花帽，刘海下露出眼睛和尖耳。">
 </p>
 
 <details>
